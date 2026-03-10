@@ -1,0 +1,6 @@
+__pycache__/
+.ipynb_checkpoints
+venv/
+.env
+tracking_db.csv
+UpdatedPub150.csv
